@@ -3,9 +3,10 @@
 
     python3 tools/build.py
 
-Writes index.html, one folder per project (e.g. crowdtasksg/index.html) and
-redirect pages for the old /work and /visual-work addresses. All links are
-relative, so the site works at username.github.io and at username.github.io/repo.
+Writes index.html, one folder per project (e.g. crowdtasksg/index.html), a
+contact page and redirect pages for the old /work and /visual-work addresses.
+All links are relative, so the site works at username.github.io and at
+username.github.io/repo.
 """
 import html
 import json
@@ -15,19 +16,40 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "content" / "site.json").read_text())
 
 NAME = "Joy Ng"
-ROLE = "UX Designer"
+ROLE = "UX designer"
+KAO = "٩(˘◡˘)۶"
 EMAIL = "joyngxueqi@gmail.com"
 LINKS = [
     ("LinkedIn", "https://www.linkedin.com/in/joy-ng"),
     ("LottieFiles", "https://lottiefiles.com/joyng"),
     ("Facebook", "https://www.facebook.com/joyngxueqi/"),
 ]
-SECTION_IDS = {"work": "ux-work", "visual-work": "visual-work"}
+SECTION_IDS = {"work": "work", "visual-work": "visual"}
+
+# Topic filters on the home page. Edit freely: keys are project slugs.
+TOPICS = {"civic": "Civic tech", "crowd": "Crowdsourcing", "fin": "Fintech", "research": "Research & prototypes"}
+PROJECT_TOPICS = {
+    "covid19-national-projects": ["civic"],
+    "crowdtasksg": ["civic", "crowd"],
+    "respondersg": ["civic", "crowd"],
+    "personal-alert-button-system": ["civic"],
+    "oneservice-mobile-app-v4": ["civic", "crowd"],
+    "flowbanker-fx-portal": ["fin"],
+    "digital-token-login-biometric-2fa": ["fin"],
+    "quizzoo": ["research", "crowd"],
+    "smart-tracker-for-people-with-dementia-pwd": ["research"],
+    "the-experience-of-collecting-music-in-the-streaming-age": ["research"],
+    "crowd-trails-experience-of-places": ["research", "crowd"],
+    "sonicbard-real-time-sound-control-for-storytellers": ["research"],
+    "scribz-gesture-based-interaction": ["research"],
+}
 
 esc = html.escape
+ARROW = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>'
 
 
-def head(title, prefix, description=""):
+def head(title, prefix, description="", dark=False):
+    home = prefix or "./"
     desc = f'<meta name="description" content="{esc(description)}">' if description else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -39,32 +61,37 @@ def head(title, prefix, description=""):
 <link rel="icon" href="{prefix}{SITE['favicon']}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="{prefix}css/style.css">
 </head>
-<body>
+<body{' class="dark"' if dark else ''}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
-  <a class="wordmark" href="{prefix or './'}">{NAME}</a>
+  <a class="wordmark" href="{home}">joy ng <span class="kao" aria-hidden="true">{KAO}</span></a>
   <nav class="topnav" aria-label="Main">
-    <a href="{prefix or './'}#ux-work">UX work</a>
-    <a href="{prefix or './'}#visual-work">Visual work</a>
-    <a href="{prefix}contact/">Contact</a>
+    <a href="{home}#work">Work</a>
+    <a href="{home}#visual">Visual</a>
+    <a href="https://lottiefiles.com/joyng" target="_blank" rel="noopener">Motion</a>
+    <a class="pill" href="{prefix}contact/">Say hi</a>
   </nav>
 </header>
 <main id="main">
 """
 
 
-def foot(prefix):
-    links = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in LINKS)
+def foot(prefix, cta=True):
+    links = "".join(f'<a href="{u}" target="_blank" rel="noopener">{esc(n)}</a>' for n, u in LINKS)
+    big = f"""<p class="label lime">Contact</p>
+    <h2 class="footer-title">Got a crowd to design for? Let's talk.</h2>
+    <a class="footer-mail" href="mailto:{EMAIL}">{EMAIL} {ARROW}</a>""" if cta else ""
     return f"""</main>
-<footer class="footer">
-  <div class="footer-inner">
-    <p class="footer-cta">Let's work together.</p>
-    <a class="footer-mail" href="mailto:{EMAIL}">{EMAIL}</a>
-    <ul class="footer-links">{links}</ul>
-    <p class="footer-small">&copy; {NAME}</p>
+<footer class="footer" id="contact">
+  <div class="wrap">
+    {big}
+    <div class="footer-bar">
+      <div class="footer-links">{links}</div>
+      <span>&copy; {NAME} {KAO}</span>
+    </div>
   </div>
 </footer>
 <div class="lightbox" hidden><button class="lightbox-close" aria-label="Close">&times;</button><img alt=""></div>
@@ -74,15 +101,30 @@ def foot(prefix):
 """
 
 
-def card(c, prefix):
-    meta = " · ".join(x for x in [c.get("date")] if x)
-    return f"""<a class="card" href="{prefix}{c['slug']}/">
-  <div class="card-media"><img src="{prefix}{c['cover']}" alt="" loading="lazy" decoding="async"></div>
-  <div class="card-body">
-    <h3 class="card-title">{esc(c['title'])}</h3>
-    {f'<p class="card-desc">{esc(c["description"])}</p>' if c.get('description') else ''}
-    {f'<p class="card-meta">{esc(meta)}</p>' if meta else ''}
-  </div>
+def tag(t):
+    return f'<span class="tag">{esc(t)}</span>'
+
+
+def row(i, c, prefix):
+    topics = PROJECT_TOPICS.get(c["slug"], [])
+    tags = "".join(tag(TOPICS[t]) for t in topics)
+    return f"""<li class="row" data-topics="{' '.join(topics)}">
+  <a href="{prefix}{c['slug']}/">
+    <span class="row-year">{esc(c.get('date', ''))}</span>
+    <span class="row-main">
+      <span class="row-head"><span class="row-no">{i:02d}</span><span class="row-title">{esc(c['title'])}</span></span>
+      {f'<span class="row-desc">{esc(c["description"])}</span>' if c.get('description') else ''}
+      <span class="tags">{tags}</span>
+    </span>
+    <span class="row-thumb"><img src="{prefix}{c['cover']}" alt="" loading="lazy" decoding="async"></span>
+  </a>
+</li>"""
+
+
+def tile(c, prefix):
+    return f"""<a class="vtile" href="{prefix}{c['slug']}/">
+  <span class="vtile-img"><img src="{prefix}{c['cover']}" alt="" loading="lazy" decoding="async"></span>
+  <span class="vtile-meta"><span>{esc(c['title'])}</span><span class="mono">{esc(c.get('date', ''))}</span></span>
 </a>"""
 
 
@@ -91,8 +133,7 @@ def render_text(items):
     for it in items:
         k = it["kind"]
         if k in ("ul", "ol"):
-            lis = "".join(f"<li>{i}</li>" for i in it["items"])
-            out.append(f"<{k}>{lis}</{k}>")
+            out.append(f"<{k}>" + "".join(f"<li>{i}</li>" for i in it["items"]) + f"</{k}>")
         elif k == "h2":
             out.append(f"<h2>{it['html']}</h2>")
         elif k == "h3":
@@ -127,7 +168,7 @@ def render_block(b, prefix, title):
     if t == "video":
         style = f' style="--w:{b["width"]}%"' if b.get("width", 100) < 100 else ""
         mw = f' style="max-width:{b["maxw"]}px"' if b.get("maxw") and b.get("width", 100) == 100 else ""
-        return (f'<figure class="media"{style}><video src="{prefix}{b["src"]}" poster="{prefix}{b["poster"]}" '
+        return (f'<figure class="media video"{style}><video src="{prefix}{b["src"]}" poster="{prefix}{b["poster"]}" '
                 f'controls muted loop playsinline preload="metadata"{mw}></video>{figcaption(b)}</figure>')
     if t == "embed":
         mw = f"max-width:{b['maxw']}px;" if b.get("maxw") else ""
@@ -135,7 +176,7 @@ def render_block(b, prefix, title):
                 f'<iframe src="{esc(b["src"])}" title="{esc(title)}" loading="lazy" allowfullscreen></iframe></div>'
                 f"{figcaption(b)}</figure>")
     if t == "form":
-        return ""  # replaced by the contact page layout
+        return ""
     raise ValueError(t)
 
 
@@ -145,27 +186,49 @@ def write(path, text):
 
 
 # ---------- home ----------
-p = ""
-sections = []
-for group in SITE["nav"]:
-    covers = SITE["galleries"][group["slug"]]
-    sid = SECTION_IDS.get(group["slug"], group["slug"])
-    sections.append(f"""<section class="section" id="{sid}">
-  <div class="section-head"><h2>{esc(group['title'])}</h2><span class="count">{len(covers)} projects</span></div>
-  <div class="grid">{''.join(card(c, p) for c in covers)}</div>
-</section>""")
+ux = SITE["galleries"]["work"]
+visual = SITE["galleries"]["visual-work"]
+years = [int(c["date"]) for g in SITE["galleries"].values() for c in g if c.get("date", "").isdigit()]
+span = f"{min(years)} — {max(years)}"
+n_crowd = sum(1 for c in ux if "crowd" in PROJECT_TOPICS.get(c["slug"], []))
 
-home = head(f"{NAME} — {ROLE} Portfolio", p, f"{NAME}, {ROLE}. Selected UX and visual work.") + f"""
-<section class="hero">
-  <p class="eyebrow">{ROLE}</p>
-  <h1>Hi, I'm {NAME.split()[0]}. <span class="wave" aria-hidden="true">٩(˘◡˘)۶</span></h1>
-  <p class="hero-sub">This is my portfolio: product and service design for government, finance and research projects, plus some visual work.</p>
-  <div class="hero-actions">
-    <a class="btn" href="#ux-work">See my work</a>
-    <a class="btn btn-ghost" href="contact/">Get in touch</a>
+chips = [("all", "All", len(ux))] + [
+    (k, v, sum(1 for c in ux if k in PROJECT_TOPICS.get(c["slug"], []))) for k, v in TOPICS.items()]
+chip_html = "".join(
+    f'<button class="chip" type="button" data-filter="{k}" aria-pressed="{"true" if k == "all" else "false"}">'
+    f'{esc(label)} <span class="mono">{n}</span></button>' for k, label, n in chips)
+ticker = " ✦ ".join(esc(c["title"]) for c in ux)
+
+p = ""
+home = head(f"{NAME} — UX designer portfolio", p, f"{NAME}, {ROLE}. Designing for the crowd, one person at a time.") + f"""
+<section class="hero wrap" id="top">
+  <p class="label">{ROLE} · Portfolio {span}</p>
+  <h1>Designing for the <mark>crowd</mark>,<br>one person at a time.</h1>
+  <div class="hero-foot">
+    <p class="hero-sub">Civic apps that let a nation pitch in, alert systems for seniors living alone, banking flows that have to feel safe. I research, prototype and ship products where many people take part.</p>
+    <dl class="stats">
+      <div><dt>Case studies</dt><dd>{len(ux)}</dd></div>
+      <div><dt>Crowdsourced</dt><dd>{n_crowd}</dd></div>
+      <div><dt>Years</dt><dd class="blue">{max(years) - min(years) + 1}</dd></div>
+    </dl>
   </div>
 </section>
-{''.join(sections)}
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>{ticker} ✦ </span><span>{ticker} ✦ </span></div></div>
+
+<section class="wrap section" id="work">
+  <div class="section-head">
+    <h2>Selected UX work</h2>
+    <div class="chips" role="group" aria-label="Filter projects by topic">{chip_html}</div>
+  </div>
+  <ol class="rows">{''.join(row(i + 1, c, p) for i, c in enumerate(ux))}</ol>
+  <p class="empty" hidden>No projects in this topic.</p>
+</section>
+
+<section class="wrap section" id="visual">
+  <div class="section-head"><h2>Visual work</h2></div>
+  <div class="vgrid">{''.join(tile(c, p) for c in visual)}</div>
+</section>
 """ + foot(p)
 write(ROOT / "index.html", home)
 
@@ -177,25 +240,33 @@ for idx, (group, proj) in enumerate(order):
     page = SITE["pages"][proj["slug"]]
     info = cover_info.get(proj["slug"], {})
     sid = SECTION_IDS.get(group["slug"], group["slug"])
+    is_ux = group["slug"] == "work"
+    number = idx + 1 if is_ux else idx + 1 - len(SITE["nav"][0]["projects"])
     prev_p = order[idx - 1][1] if idx > 0 else None
     next_p = order[idx + 1][1] if idx < len(order) - 1 else None
     body = "\n".join(render_block(b, p, page["title"]) for b in page["blocks"])
-    pager = '<nav class="pager" aria-label="More projects">'
-    pager += (f'<a class="pager-prev" href="{p}{prev_p["slug"]}/"><span>Previous</span>{esc(prev_p["title"])}</a>'
+    desc = page.get("description") or info.get("description") or ""
+    topics = [TOPICS[t] for t in PROJECT_TOPICS.get(proj["slug"], [])]
+    chips_top = tag(("Case study " if is_ux else "Visual ") + f"{number:02d}") + "".join(tag(t) for t in topics)
+    facts = [("Year", info.get("date", "")), ("Type", "UX work" if is_ux else "Visual work"),
+             ("Topics", " · ".join(topics) or "Visual design")]
+    facts_html = "".join(f"<div><dt>{k}</dt><dd>{esc(v)}</dd></div>" for k, v in facts if v)
+    pager = '<nav class="pager wrap" aria-label="More projects">'
+    pager += (f'<a href="{p}{prev_p["slug"]}/"><span class="label">&larr; Previous</span>{esc(prev_p["title"])}</a>'
               if prev_p else "<span></span>")
-    pager += (f'<a class="pager-next" href="{p}{next_p["slug"]}/"><span>Next</span>{esc(next_p["title"])}</a>'
+    pager += (f'<a class="next" href="{p}{next_p["slug"]}/"><span class="label">Next &rarr;</span>{esc(next_p["title"])}</a>'
               if next_p else "<span></span>")
     pager += "</nav>"
-    desc = page.get("description") or info.get("description") or ""
     html_out = head(f"{page['title']} — {NAME}", p, desc) + f"""
 <article class="project">
-  <header class="project-head">
-    <a class="back" href="{p}#{sid}">&larr; {esc(group['title'])}</a>
+  <header class="project-head wrap">
+    <a class="back label" href="{p}#{sid}">&larr; All work</a>
+    <div class="tags">{chips_top}</div>
     <h1>{esc(page['title'])}</h1>
     {f'<p class="project-desc">{esc(desc)}</p>' if desc else ''}
-    {f'<p class="project-meta">{esc(info["date"])}</p>' if info.get('date') else ''}
+    <dl class="facts">{facts_html}</dl>
   </header>
-  <div class="project-body">
+  <div class="project-body wrap">
 {body}
   </div>
   {pager}
@@ -204,16 +275,15 @@ for idx, (group, proj) in enumerate(order):
     write(ROOT / proj["slug"] / "index.html", html_out)
 
 # ---------- contact ----------
-links = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)} &rarr;</a></li>' for n, u in LINKS)
-contact = head(f"Contact — {NAME}", p, f"Get in touch with {NAME}.") + f"""
-<section class="contact">
-  <p class="eyebrow">Contact</p>
-  <h1>Say hello.</h1>
-  <p class="hero-sub">The quickest way to reach me is by email. I'm also on LinkedIn.</p>
-  <a class="btn" href="mailto:{EMAIL}">Email me</a>
+links = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)} {ARROW}</a></li>' for n, u in LINKS)
+contact = head(f"Contact — {NAME}", p, f"Get in touch with {NAME}.", dark=True) + f"""
+<section class="contact wrap">
+  <p class="label lime">Contact</p>
+  <h1>Got a crowd to design for? Let's talk.</h1>
+  <a class="footer-mail" href="mailto:{EMAIL}">{EMAIL} {ARROW}</a>
   <ul class="contact-links">{links}</ul>
 </section>
-""" + foot(p)
+""" + foot(p, cta=False)
 write(ROOT / "contact" / "index.html", contact)
 
 # ---------- redirects for old gallery URLs ----------

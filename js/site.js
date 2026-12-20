@@ -1,3 +1,23 @@
+// Topic filters on the home page.
+(function () {
+  var chips = document.querySelectorAll(".chip[data-filter]");
+  if (!chips.length) return;
+  var rows = document.querySelectorAll(".row");
+  var empty = document.querySelector(".empty");
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      var f = chip.dataset.filter, shown = 0;
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      rows.forEach(function (r) {
+        var on = f === "all" || (" " + r.dataset.topics + " ").indexOf(" " + f + " ") > -1;
+        r.hidden = !on;
+        if (on) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    });
+  });
+})();
+
 // Click an image in a project to view it full size. Esc or click to close.
 (function () {
   var box = document.querySelector(".lightbox");
