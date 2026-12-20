@@ -1,0 +1,4306 @@
+{
+ "nav": [
+  {
+   "title": "UX Work",
+   "slug": "work",
+   "projects": [
+    {
+     "title": "Covid19 National Projects",
+     "slug": "covid19-national-projects"
+    },
+    {
+     "title": "CrowdTaskSG",
+     "slug": "crowdtasksg"
+    },
+    {
+     "title": "ResponderSG",
+     "slug": "respondersg"
+    },
+    {
+     "title": "Personal Alert Button System",
+     "slug": "personal-alert-button-system"
+    },
+    {
+     "title": "OneService Mobile App V4",
+     "slug": "oneservice-mobile-app-v4"
+    },
+    {
+     "title": "Flowbanker - FX Portal",
+     "slug": "flowbanker-fx-portal"
+    },
+    {
+     "title": "Digital Token Login",
+     "slug": "digital-token-login-biometric-2fa"
+    },
+    {
+     "title": "Quizzoo",
+     "slug": "quizzoo"
+    },
+    {
+     "title": "Smart tracker for people with Dementia (PwD)",
+     "slug": "smart-tracker-for-people-with-dementia-pwd"
+    },
+    {
+     "title": "Collecting Music in the Streaming Age",
+     "slug": "the-experience-of-collecting-music-in-the-streaming-age"
+    },
+    {
+     "title": "CrowdTrails – Experience of places",
+     "slug": "crowd-trails-experience-of-places"
+    },
+    {
+     "title": "sonicBard - Tell Story with Sound",
+     "slug": "sonicbard-real-time-sound-control-for-storytellers"
+    },
+    {
+     "title": "Scribz – Gesture Based Interaction",
+     "slug": "scribz-gesture-based-interaction"
+    }
+   ]
+  },
+  {
+   "title": "Visual Work",
+   "slug": "visual-work",
+   "projects": [
+    {
+     "title": "SCB Research Portal",
+     "slug": "scb-research-portal"
+    },
+    {
+     "title": "Online Sales Dashboard",
+     "slug": "online-sales-dashboard"
+    },
+    {
+     "title": "Megaline Travel Logo",
+     "slug": "megaline-logo"
+    },
+    {
+     "title": "Vision Advisory Logo",
+     "slug": "vision-advisory-logo"
+    }
+   ]
+  }
+ ],
+ "galleries": {
+  "work": [
+   {
+    "slug": "covid19-national-projects",
+    "title": "Covid19 National Projects",
+    "description": "A series of national projects to help battle Covid-19",
+    "date": "2020",
+    "cover": "assets/covers/covid19-national-projects.jpg"
+   },
+   {
+    "slug": "crowdtasksg",
+    "title": "CrowdTaskSG",
+    "description": "Harnessing the collective intelligence of a nation",
+    "date": "2020",
+    "cover": "assets/covers/crowdtasksg.jpg"
+   },
+   {
+    "slug": "respondersg",
+    "title": "ResponderSG",
+    "description": "Mobile app to crowdsource for nearby responders",
+    "date": "2019",
+    "cover": "assets/covers/respondersg.jpg"
+   },
+   {
+    "slug": "personal-alert-button-system",
+    "title": "Personal Alert Button System",
+    "description": "An emergency button and response model to assist in independent living for seniors",
+    "date": "2019",
+    "cover": "assets/covers/personal-alert-button-system.jpg"
+   },
+   {
+    "slug": "oneservice-mobile-app-v4",
+    "title": "OneService Mobile App V4",
+    "description": "Crowdsource to report municipal issues - Participatory App for Urban Planning",
+    "date": "2018",
+    "cover": "assets/covers/oneservice-mobile-app-v4.jpg"
+   },
+   {
+    "slug": "flowbanker-fx-portal",
+    "title": "Flowbanker - FX Portal",
+    "description": "A FX hedging portal for MNC clients",
+    "date": "2017",
+    "cover": "assets/covers/flowbanker-fx-portal.jpg"
+   },
+   {
+    "slug": "digital-token-login-biometric-2fa",
+    "title": "Digital Token Login",
+    "description": "Designing the first-time setup for soft-token login with biometrics 2FA",
+    "date": "2017",
+    "cover": "assets/covers/digital-token-login-biometric-2fa.jpg"
+   },
+   {
+    "slug": "quizzoo",
+    "title": "Quizzoo",
+    "description": "Quizzoo is an online platform that crowdsource participants and facilitates payments for researchers.",
+    "date": "2016",
+    "cover": "assets/covers/quizzoo.jpg"
+   },
+   {
+    "slug": "smart-tracker-for-people-with-dementia-pwd",
+    "title": "Smart tracker for people with Dementia (PwD)",
+    "description": "Wander!lost is a smart tracker prototype designed from the care-centered approach., to mitigate the risk of wandering (and getting lost) among people with Dementia (PwD) through the use of A.I",
+    "date": "2016",
+    "cover": "assets/covers/smart-tracker-for-people-with-dementia-pwd.png"
+   },
+   {
+    "slug": "the-experience-of-collecting-music-in-the-streaming-age",
+    "title": "Collecting Music in the Streaming Age",
+    "description": "An experiment on the experience of digital collection and possession",
+    "date": "2016",
+    "cover": "assets/covers/the-experience-of-collecting-music-in-the-streaming-age.jpg"
+   },
+   {
+    "slug": "crowd-trails-experience-of-places",
+    "title": "CrowdTrails – Experience of places",
+    "description": "Crowd Trails is a location-aware mobile application for creating and sharing geographic trails.",
+    "date": "2014",
+    "cover": "assets/covers/crowd-trails-experience-of-places.jpg"
+   },
+   {
+    "slug": "sonicbard-real-time-sound-control-for-storytellers",
+    "title": "sonicBard - Tell Story with Sound",
+    "description": "Enhancing the experience of traditional storytelling with real time sound control in performances",
+    "date": "2013",
+    "cover": "assets/covers/sonicbard-real-time-sound-control-for-storytellers.jpg"
+   },
+   {
+    "slug": "scribz-gesture-based-interaction",
+    "title": "Scribz – Gesture Based Interaction",
+    "description": "Scribz, an annotation tool, is a gesture interaction product that can used in a office context for creative professionals.",
+    "date": "2012",
+    "cover": "assets/covers/scribz-gesture-based-interaction.jpg"
+   }
+  ],
+  "visual-work": [
+   {
+    "slug": "scb-research-portal",
+    "title": "SCB Research Portal",
+    "description": "",
+    "date": "2017",
+    "cover": "assets/covers/scb-research-portal.jpg"
+   },
+   {
+    "slug": "online-sales-dashboard",
+    "title": "Online Sales Dashboard",
+    "description": "",
+    "date": "2017",
+    "cover": "assets/covers/online-sales-dashboard.jpg"
+   },
+   {
+    "slug": "megaline-logo",
+    "title": "Megaline Travel Logo",
+    "description": "",
+    "date": "2016",
+    "cover": "assets/covers/megaline-logo.jpg"
+   },
+   {
+    "slug": "vision-advisory-logo",
+    "title": "Vision Advisory Logo",
+    "description": "",
+    "date": "2015",
+    "cover": "assets/covers/vision-advisory-logo.jpg"
+   }
+  ]
+ },
+ "pages": {
+  "covid19-national-projects": {
+   "title": "Covid19 National Projects",
+   "description": "A series of national projects to help battle Covid-19",
+   "blocks": [
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/01.jpg",
+     "width": 100,
+     "w": 595,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Lean product development process"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/02.png",
+     "width": 100,
+     "w": 1518,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Maskgowhere"
+      },
+      {
+       "kind": "lead",
+       "html": "Designed and built within a day - launched in February 1, 2020. The website allows residents to find out where to collect free masks that are given out by the government. The challenges for this project are the fluid requirements, and data purity. That restricts what the UI can display. I get to choose the product name, and set the tone of the copy too - a rarity indeed."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/03.jpg",
+     "width": 100,
+     "w": 1149,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Flugowhere"
+      },
+      {
+       "kind": "p",
+       "html": "Designed and built in a week - launched in February 2020. The website allows residents to search for the nearest PHPC (Public Health Preparedness Clinics) which are better equipped to examine suspect cases of COVID-19. It's a no brainer to retain the original branding of maskgowhere - since this was the second product from this series of COVID project. However, the challenges for this project are the quick turnaround for UI prototypes.<br><br>I had 2 days to ideate what sort of UI patterns work best on mobile phones (given that 95% of our users are using mobile devices). The end decision is to use fuzzy search field, a simple list view for the results, and an embedded map view - because the developers are more comfortable with these patterns in terms of development time."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/04.jpg",
+     "width": 100,
+     "w": 1116,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Which has a better mobile experience? List view OR Map with list view"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/05.jpg",
+     "width": 100,
+     "w": 1121,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Gowhere - tying all together as one product"
+      },
+      {
+       "kind": "lead",
+       "html": "As more and more agencies start to create their own products (silo at work here), we start to see confusion from the citizens on the myriad of govt digital products that are related to COVID-19. We quickly took this opportunity to do up another micropage - which serves as the ultimate homepage for all government websites to fight against COVID-19."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/06.jpg",
+     "width": 100,
+     "w": 1153,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/07.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Monitoring user feedback and usage pattern"
+      },
+      {
+       "kind": "p",
+       "html": "We use Hotjar and our own sentimenter plugin to monitor ground sentiments. This is how we can rapidly evaluate and make changes to live deployed product."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/covid19-national-projects/08.jpg",
+       "w": 818,
+       "h": 1114
+      },
+      {
+       "src": "assets/covid19-national-projects/09.jpg",
+       "w": 818,
+       "h": 1110
+      },
+      {
+       "src": "assets/covid19-national-projects/10.jpg",
+       "w": 815,
+       "h": 1114
+      },
+      {
+       "src": "assets/covid19-national-projects/11.jpg",
+       "w": 1100,
+       "h": 1114
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Microinteractions for some light heartedness in dire times"
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "src": "assets/covid19-national-projects/video-FNAbEYzE3uh.mp4",
+     "ratio": 51.52,
+     "maxw": 330,
+     "width": 100,
+     "caption": null,
+     "ccv_id": "FNAbEYzE3uh",
+     "poster": "assets/covid19-national-projects/video-FNAbEYzE3uh.jpg"
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Accessibility and Multi-languages"
+      },
+      {
+       "kind": "p",
+       "html": "I pushed hard for accessibility and multi-language - being able to access to information should be a universal right, that includes being able to read the information in their own language."
+      },
+      {
+       "kind": "p",
+       "html": "It started with getting co-workers to help with translation. And today, we are on our way to hire own team of translators! That means, more accessible content to come in the future!"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/12.jpg",
+     "width": 100,
+     "w": 1247,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Challenges and Learnings"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️ Meaningful projects with adrenaline rush"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️ Solid teamwork"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️ Handle ambiguity well"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️ Challenge of tying it all back together"
+      },
+      {
+       "kind": "h2",
+       "html": "My proudest moment"
+      },
+      {
+       "kind": "p",
+       "html": "When I see community of works that were influenced by gowhere branding. GoWhere has been associated with simple, clean design. It's transactional, minimal copy. We have continued to spin off other related Gowhere projects such as supportgowhere (COVID-19 finance help schemes calculator). Being able to help through what I do for a living - design UX, and stay at home is a privilege."
+      },
+      {
+       "kind": "p",
+       "html": "Receiving appreciation messages from the public is a moment to remember!"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/covid19-national-projects/13.jpg",
+     "width": 55,
+     "w": 1920,
+     "caption": null
+    }
+   ]
+  },
+  "crowdtasksg": {
+   "title": "CrowdTaskSG",
+   "description": "Harnessing the collective intelligence of a nation",
+   "blocks": [
+    {
+     "type": "image",
+     "src": "assets/crowdtasksg/01.jpg",
+     "width": 80,
+     "w": 1178,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Product vision"
+      },
+      {
+       "kind": "p",
+       "html": "To empower smart citizens to participate in Singapore’s smart city program"
+      },
+      {
+       "kind": "h3",
+       "html": "Smart cities"
+      },
+      {
+       "kind": "p",
+       "html": "Technology. Data. People."
+      },
+      {
+       "kind": "p",
+       "html": "\"For whom and for what purpose are smart cities being developed?” - Kitchin (2016)"
+      },
+      {
+       "kind": "h3",
+       "html": "Smart citizens"
+      },
+      {
+       "kind": "p",
+       "html": "Citizens to participate as decision-makers rather than mere data providers/service users."
+      },
+      {
+       "kind": "p",
+       "html": "“An individual who steps forward to actively support the process of creating a better place on a voluntary basis”"
+      },
+      {
+       "kind": "h3",
+       "html": "Product goals &amp; KPIs"
+      },
+      {
+       "kind": "p",
+       "html": "— Heighten citizens’ sense of involvement in smart city"
+      },
+      {
+       "kind": "p",
+       "html": "— Stronger citizen’s identification (pride) with smart city initiative"
+      },
+      {
+       "kind": "p",
+       "html": "— Accelerate government’s efforts to create smarter and better city"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Process"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/crowdtasksg/02.jpg",
+     "width": 100,
+     "w": 1527,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Discovery"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/crowdtasksg/03.jpg",
+       "w": 1167,
+       "h": 684
+      },
+      {
+       "src": "assets/crowdtasksg/04.jpg",
+       "w": 1013,
+       "h": 607
+      },
+      {
+       "src": "assets/crowdtasksg/05.jpg",
+       "w": 1445,
+       "h": 813
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Product features"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/crowdtasksg/06.jpg",
+       "w": 1367,
+       "h": 669
+      },
+      {
+       "src": "assets/crowdtasksg/07.jpg",
+       "w": 876,
+       "h": 660
+      },
+      {
+       "src": "assets/crowdtasksg/08.jpg",
+       "w": 1550,
+       "h": 839
+      },
+      {
+       "src": "assets/crowdtasksg/09.jpg",
+       "w": 1200,
+       "h": 663
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "UI Design"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/crowdtasksg/10.jpg",
+     "width": 100,
+     "w": 1174,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/crowdtasksg/11.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/crowdtasksg/12.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    }
+   ]
+  },
+  "respondersg": {
+   "title": "ResponderSG",
+   "description": "Mobile app to crowdsource for nearby responders",
+   "blocks": [
+    {
+     "type": "image",
+     "src": "assets/respondersg/01.jpg",
+     "width": 100,
+     "w": 1257,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Project Goal"
+      },
+      {
+       "kind": "p",
+       "html": "Explore, design, and evaluate a mobile app to mobilize nearby responders to check on uncontactable seniors who pressed the emergency button"
+      },
+      {
+       "kind": "h3",
+       "html": "2 phases evaluative research"
+      },
+      {
+       "kind": "p",
+       "html": "1. Formative: Understand motivations and barriers towards usage of an existing MyResponder mobile app"
+      },
+      {
+       "kind": "p",
+       "html": "2. Summative: Evaluate usability of new mobile app ResponderSG"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/02.png",
+     "width": 80,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Process"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/03.png",
+     "width": 100,
+     "w": 764,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Research phase 1"
+      },
+      {
+       "kind": "lead",
+       "html": "Understanding motivations and barriers towards usage of an existing MyResponder mobile app"
+      },
+      {
+       "kind": "h3",
+       "html": "Research Question"
+      },
+      {
+       "kind": "p",
+       "html": "What are the motivations and barriers toward responding as a first responder?"
+      },
+      {
+       "kind": "h3",
+       "html": "Study design"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Convenience sampling with 10 myResponder app users"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ They are 18 to 50 y/o, students &amp; working adults"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ 7 of them responded before, while 3 have not responded"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Semi-structured face-to-face interviews with avg 1 hour each"
+      },
+      {
+       "kind": "h3",
+       "html": "Interview protocol"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ 2 sets of interview protocols for responders and non-responders"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Included a walkthrough exercise, 1) Plot out emotion graph (responder), 2) Walk us through the mobile app (non-responder)"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/respondersg/04.png",
+       "w": 1920,
+       "h": 911
+      },
+      {
+       "src": "assets/respondersg/05.png",
+       "w": 1354,
+       "h": 982
+      },
+      {
+       "src": "assets/respondersg/06.png",
+       "w": 607,
+       "h": 556
+      },
+      {
+       "src": "assets/respondersg/07.png",
+       "w": 577,
+       "h": 845
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Analysis"
+      },
+      {
+       "kind": "h3",
+       "html": "Emotional journey map"
+      },
+      {
+       "kind": "p",
+       "html": "Sense making of plotted graph to help us identify pain points and ways to improve, to help us empathize and prioritize features"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/08.png",
+     "width": 100,
+     "w": 1509,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/09.png",
+     "width": 100,
+     "w": 1553,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Verbatim transcript"
+      },
+      {
+       "kind": "h3",
+       "html": "Clustering analysis"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/respondersg/10.png",
+       "w": 807,
+       "h": 914
+      },
+      {
+       "src": "assets/respondersg/11.png",
+       "w": 1133,
+       "h": 853
+      },
+      {
+       "src": "assets/respondersg/12.png",
+       "w": 956,
+       "h": 969
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Findings and design recommendations"
+      },
+      {
+       "kind": "h3",
+       "html": "Barriers to responding"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Lack of confidence"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Bystander effect"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Fear of liability/causing harm"
+      },
+      {
+       "kind": "h3",
+       "html": "Motivating factors for responding"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Sense of responsibilities"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Feeling able to help"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Sense of excitement"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/respondersg/13.png",
+       "w": 1157,
+       "h": 793
+      },
+      {
+       "src": "assets/respondersg/14.png",
+       "w": 1200,
+       "h": 828
+      },
+      {
+       "src": "assets/respondersg/15.png",
+       "w": 263,
+       "h": 387
+      },
+      {
+       "src": "assets/respondersg/16.png",
+       "w": 256,
+       "h": 443
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Design features prioritization"
+      },
+      {
+       "kind": "h3",
+       "html": "Proritization exercise together as a team"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Contextualizing MoSCoW - Agreeing on what it means to be a must have, should have, could have, won't have among the team, given the resources and timeline we have"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Ranking features based on findings"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/respondersg/17.png",
+       "w": 772,
+       "h": 902
+      },
+      {
+       "src": "assets/respondersg/18.png",
+       "w": 1085,
+       "h": 533
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "User journey flow"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/19.png",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "APP UI"
+      },
+      {
+       "kind": "lead",
+       "html": "Sign up | Setting up profile"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/20.png",
+     "width": 100,
+     "w": 1882,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "lead",
+       "html": "Static home | Accepting case | On an active ongoing case"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/21.png",
+     "width": 100,
+     "w": 1890,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "lead",
+       "html": "Submit feedback | View past cases | View profile"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/22.png",
+     "width": 100,
+     "w": 1882,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "microinteractions and animations"
+      },
+      {
+       "kind": "p",
+       "html": "Lottiefiles in json format, allows developers to easily integrate animations into their build"
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "src": "assets/respondersg/video-NmgB8vrcdw2.mp4",
+     "ratio": 177.78,
+     "maxw": 720,
+     "width": 35,
+     "caption": "Splash screen",
+     "ccv_id": "NmgB8vrcdw2",
+     "poster": "assets/respondersg/video-NmgB8vrcdw2.jpg"
+    },
+    {
+     "type": "video",
+     "src": "assets/respondersg/video-2s3TIbhKxIa.mp4",
+     "ratio": 177.78,
+     "maxw": 720,
+     "width": 35,
+     "caption": "Seeking for location permission",
+     "ccv_id": "2s3TIbhKxIa",
+     "poster": "assets/respondersg/video-2s3TIbhKxIa.jpg"
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Research phase 2"
+      },
+      {
+       "kind": "h3",
+       "html": "Usability evaluation of the new screens"
+      },
+      {
+       "kind": "p",
+       "html": "Round 1: Lab test with 5 participants"
+      },
+      {
+       "kind": "p",
+       "html": "Round 2: Improve the UI, field test with 15 participants"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/respondersg/23.png",
+       "w": 495,
+       "h": 680
+      },
+      {
+       "src": "assets/respondersg/24.png",
+       "w": 565,
+       "h": 324
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Findings and design recommendations"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/respondersg/25.png",
+       "w": 893,
+       "h": 472
+      },
+      {
+       "src": "assets/respondersg/26.png",
+       "w": 824,
+       "h": 512
+      },
+      {
+       "src": "assets/respondersg/27.png",
+       "w": 867,
+       "h": 505
+      },
+      {
+       "src": "assets/respondersg/28.png",
+       "w": 873,
+       "h": 508
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Challenges and Learnings"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "the intricate balance between UX and Security"
+      },
+      {
+       "kind": "lead",
+       "html": "\"If you want it really secured, keep it in the vault and don't release the app\" - things I said in one of the frustrating moments trying to work things out with cybersecurity team."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/29.png",
+     "width": 100,
+     "w": 531,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Strategically, extended research to quality of CPR (WIP)"
+      },
+      {
+       "kind": "p",
+       "html": "We needed some ammunition to kickstart our integration plan, to merge ResponderSG with MyResponder (existing app; different team)"
+      },
+      {
+       "kind": "p",
+       "html": "Hence, we extended the research that is initially out-of-scope , so to gain a foothold into this field."
+      },
+      {
+       "kind": "p",
+       "html": "Is animation-assisted CPR more effective than dispatcher-assisted CPR in increasing CPR quality?"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/respondersg/30.png",
+     "width": 100,
+     "w": 1104,
+     "caption": null
+    }
+   ]
+  },
+  "personal-alert-button-system": {
+   "title": "Personal Alert Button System",
+   "description": "An emergency button and response model to assist in independent living for seniors",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "The system consists of three interfaces -"
+      },
+      {
+       "kind": "lead",
+       "html": "A physical button powered by LoRaWAN protocol, a web portal for managing cases, and a responder mobile app"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/01.png",
+     "width": 100,
+     "w": 1824,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/02.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "First thing first, what are the goals?"
+      },
+      {
+       "kind": "h3",
+       "html": "Business goal"
+      },
+      {
+       "kind": "p",
+       "html": "Enable independent living for seniors, which is essential for successful ageing (for individuals), and free up healthcare resources given Singapore's ageing population issue (policy)."
+      },
+      {
+       "kind": "h3",
+       "html": "Project goal"
+      },
+      {
+       "kind": "p",
+       "html": "Build a scalable and affordable product that allows seniors to live independently and confidently, alleviating the fear of not being attended to when they need help."
+      },
+      {
+       "kind": "h3",
+       "html": "Design goal"
+      },
+      {
+       "kind": "p",
+       "html": "Design a system with an IoT device that is useful, trustable, user-friendly, and importantly - has minimal false alarm."
+      },
+      {
+       "kind": "h3",
+       "html": "Research goal"
+      },
+      {
+       "kind": "p",
+       "html": "Understand senior's needs and expectations | Identify gaps of said products in the market | Evaluate and trial the system"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Process"
+      },
+      {
+       "kind": "p",
+       "html": "This is the process for this project. I am involved from end-to-end throughout this process."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/03.png",
+     "width": 100,
+     "w": 1508,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Discovery phase"
+      },
+      {
+       "kind": "p",
+       "html": "Contextual inquiry with"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ 24/7 call centre whose main business is to befriend seniors"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Senior whose home is installed with 18y/o alarm system"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Senior Activity Centres who attend to alarm alerts during operating hours only"
+      },
+      {
+       "kind": "p",
+       "html": "We identified potential blockers early in the game, answered questions on PACT (People, Activities, Context, Technology), and discovered the most important value proposition for our product. The most valuable aspect of our project is the response model, not the technology. Our emergency alert button has to be 24/7, reliable, affordable, and scalable."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/04.png",
+       "w": 1836,
+       "h": 1368
+      },
+      {
+       "src": "assets/personal-alert-button-system/05.png",
+       "w": 826,
+       "h": 846
+      },
+      {
+       "src": "assets/personal-alert-button-system/06.png",
+       "w": 1010,
+       "h": 1368
+      },
+      {
+       "src": "assets/personal-alert-button-system/07.png",
+       "w": 1119,
+       "h": 1368
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Envisioning phase"
+      },
+      {
+       "kind": "p",
+       "html": "We hosted an 3-day inception workshop to align stakeholders' expectations"
+      },
+      {
+       "kind": "p",
+       "html": "Our scrum team, along with a group of domain experts, ideate the product in a kickoff workshop - to craft product vision statement, clarify AS-IS journey map, ideate TO-BE state, sketch storyboard, prioritize user stories, and identify RAIDs (Risks/Assumptions/Issues/Dependencies), tech &amp; ops blockers."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/08.png",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "src": "assets/personal-alert-button-system/09.png",
+       "w": 1280,
+       "h": 960
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "How did we run the 3-day workshop?"
+      },
+      {
+       "kind": "h3",
+       "html": "Scrum team + business owners"
+      },
+      {
+       "kind": "p",
+       "html": "1. Discuss RAIDS (Risks, Assumptions, Issues, Dependencies)"
+      },
+      {
+       "kind": "p",
+       "html": "2. Craft product vision together"
+      },
+      {
+       "kind": "p",
+       "html": "3. Run through AS-IS journey map, and identify pain points"
+      },
+      {
+       "kind": "p",
+       "html": "4. Craft 'How Might We' statements, vote"
+      },
+      {
+       "kind": "p",
+       "html": "5. TO-BE state, crazy 8 and storyboarding"
+      },
+      {
+       "kind": "p",
+       "html": "6. Retrospective"
+      },
+      {
+       "kind": "h3",
+       "html": "Scrum team only"
+      },
+      {
+       "kind": "p",
+       "html": "1. User journey map"
+      },
+      {
+       "kind": "p",
+       "html": "2. Draw wireframes"
+      },
+      {
+       "kind": "p",
+       "html": "3. Prioritize user stories"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/10.jpg",
+       "w": 960,
+       "h": 1280
+      },
+      {
+       "src": "assets/personal-alert-button-system/11.jpg",
+       "w": 960,
+       "h": 1280
+      },
+      {
+       "src": "assets/personal-alert-button-system/12.jpg",
+       "w": 1280,
+       "h": 960
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Getting everyone to craft their ideal product vision statement, to discuss, and to vote."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/13.jpg",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "src": "assets/personal-alert-button-system/14.jpg",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "src": "assets/personal-alert-button-system/15.png",
+       "w": 1506,
+       "h": 693
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "AS-IT Journey Map"
+      },
+      {
+       "kind": "p",
+       "html": "Mapped based on contextual inquiries and competitive analysis. Workshop participants to fill in the blanks, to clarify doubts with one another, to identify pain points and vote for the ones that has to be solved. Highest voted pain points to be generalized into 'How Might We' statements."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/16.png",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "'How Might We' statements"
+      },
+      {
+       "kind": "lead",
+       "html": "Crafting HMW statements to diverge general problem statement into specific problem statements. The ones with the yellow star ⭐️ are prioritized HMW statements."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/17.png",
+     "width": 100,
+     "w": 1660,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Crazy 8 | Storyboarding | Gallery walk"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/18.png",
+     "width": 100,
+     "w": 1280,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/19.jpg",
+     "width": 100,
+     "w": 960,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Among the scrum team"
+      },
+      {
+       "kind": "p",
+       "html": "First, further ideate the product with wireframes and user journey map. Followed by expanding the user journey map into a flow diagram. Finally, using these visual artifacts to help craft user stories and prioritization."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/20.jpg",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "src": "assets/personal-alert-button-system/21.jpg",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "src": "assets/personal-alert-button-system/22.jpg",
+       "w": 1280,
+       "h": 959
+      },
+      {
+       "src": "assets/personal-alert-button-system/23.jpg",
+       "w": 1280,
+       "h": 960
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "The envisioned system"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/24.png",
+     "width": 100,
+     "w": 1186,
+     "caption": null
+    },
+    {
+     "type": "embed",
+     "src": "https://www.youtube.com/embed/5Jy9Qu4frdg",
+     "ratio": 56.31,
+     "maxw": 840,
+     "width": 100,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Designing"
+      },
+      {
+       "kind": "h3",
+       "html": "Managing Design"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Designing a bespoke system for teleoperators -"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Start with smaller user journeys"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Rapid testing at stakeholders' offices using lo-fi wireframe"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Collected more granular requirements"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/25.png",
+       "w": 909,
+       "h": 1142
+      },
+      {
+       "src": "assets/personal-alert-button-system/26.png",
+       "w": 541,
+       "h": 940
+      },
+      {
+       "src": "assets/personal-alert-button-system/27.png",
+       "w": 539,
+       "h": 984
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Case management system"
+      },
+      {
+       "kind": "p",
+       "html": "3 rounds of testing Lo-fi screens with teleoperator users, and designing the Lo-fi to Hi-fi"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/28.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Design system -"
+      },
+      {
+       "kind": "p",
+       "html": "Took awhile, but it's out! We cleared the backlog and took one design sprint to work out the design system."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/29.png",
+       "w": 1908,
+       "h": 1000
+      },
+      {
+       "src": "assets/personal-alert-button-system/30.png",
+       "w": 1920,
+       "h": 728
+      },
+      {
+       "src": "assets/personal-alert-button-system/31.png",
+       "w": 1241,
+       "h": 587
+      },
+      {
+       "src": "assets/personal-alert-button-system/32.png",
+       "w": 1134,
+       "h": 1137
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Evaluating the design"
+      },
+      {
+       "kind": "h3",
+       "html": "3 interfaces, to be tested in a 6 month trial"
+      },
+      {
+       "kind": "p",
+       "html": "1. LoRaWAN protocol Button (off-the-shelf product)"
+      },
+      {
+       "kind": "p",
+       "html": "2. Case management system web portal"
+      },
+      {
+       "kind": "p",
+       "html": "3. Responder mobile app"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/33.png",
+       "w": 1824,
+       "h": 1368
+      },
+      {
+       "src": "assets/personal-alert-button-system/34.png",
+       "w": 1433,
+       "h": 1017
+      },
+      {
+       "src": "assets/personal-alert-button-system/35.png",
+       "w": 333,
+       "h": 596
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Proof of concept - Testing the system in 6-month trial with 20 seniors"
+      },
+      {
+       "kind": "p",
+       "html": "Research questions -"
+      },
+      {
+       "kind": "p",
+       "html": "RQ1: How does using the button affects the seniors?"
+      },
+      {
+       "kind": "p",
+       "html": "RQ2: How are the seniors using the button?"
+      },
+      {
+       "kind": "p",
+       "html": "RQ3: What do the seniors think and feel about the system?"
+      },
+      {
+       "kind": "p",
+       "html": "Sample"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ n = 20 seniors who are living alone, 68 - 85 years old"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ All residing in one public housing block"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Already users of Alert Alarm System (AAS)"
+      },
+      {
+       "kind": "p",
+       "html": "Study design"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Pre-post experiment design; In-depth interviews and surveys before &amp; after intervention"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Intervention → Use Personal Alert Button (PAB) for 6 months"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/36.png",
+       "w": 914,
+       "h": 276
+      },
+      {
+       "src": "assets/personal-alert-button-system/37.png",
+       "w": 1834,
+       "h": 1069
+      },
+      {
+       "src": "assets/personal-alert-button-system/38.jpg",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "src": "assets/personal-alert-button-system/39.jpg",
+       "w": 1280,
+       "h": 960
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Results &amp; Findings"
+      },
+      {
+       "kind": "p",
+       "html": "1. Senior citizens aim to be independent"
+      },
+      {
+       "kind": "p",
+       "html": "2. Service gap in the current Alert Alarm System (AAS)"
+      },
+      {
+       "kind": "p",
+       "html": "3. Unreliable AAS technology and design make it ineffective"
+      },
+      {
+       "kind": "p",
+       "html": "4. ‘Pull the cord, and save yourself!’ - an over simplistic view of AAS"
+      },
+      {
+       "kind": "p",
+       "html": "5. PAB performed better than the AAS"
+      },
+      {
+       "kind": "p",
+       "html": "6. Seniors were careful to avoid cry wolf cases"
+      },
+      {
+       "kind": "p",
+       "html": "7. Used PAB as their urgent personal care advisors"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "1. Senior citizens aim to be independent"
+      },
+      {
+       "kind": "p",
+       "html": "Seniors, who are living alone, worry about not being attended to. Despite so, they enjoy the freedom from living alone. Seniors were reluctant to bother their next-of-kin. SACs and neighbours are great pillar of support, but it is as form of finite social resources that the senior would carefully managed and utilize."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/40.png",
+     "width": 100,
+     "w": 606,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "2. Service gap in current system"
+      },
+      {
+       "kind": "p",
+       "html": "Misconception that the AAS is a 24/7 service that links to ‘HQ’. <br><br>Pessimistic about response during SAC’s non-office hours. Despite so, seniors were vehemently against removing AAS. AAS is seen as the safety net. <br><br>Neighbours are unlikely to be effective responders: 1. Bystander effect, 2. Desensitized to siren alarm, 3. Senior’s perceived/actual ability to help. Resident volunteers is important. However, there is still a service gap as they might not ‘hear the alarm’."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/41.png",
+       "w": 458,
+       "h": 692
+      },
+      {
+       "src": "assets/personal-alert-button-system/42.png",
+       "w": 462,
+       "h": 548
+      },
+      {
+       "src": "assets/personal-alert-button-system/43.png",
+       "w": 1426,
+       "h": 799
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "3. Unreliable AAS technology and design make it ineffective"
+      },
+      {
+       "kind": "p",
+       "html": "Seniors’ impression of the AAS is that it can be unreliable as these are decade-old technologies. Too many stories of false alarms."
+      },
+      {
+       "kind": "p",
+       "html": "Most seniors coil up the pull-cord for various reasons. Form factor of pull-cord is subjected to wear and tear, increasing the chance of failure and the need for frequent maintenance checks. Placement of pull-cords not compatible with senior’s routine and furniture layout."
+      },
+      {
+       "kind": "p",
+       "html": "Design recommendations: 1. Improve the reliability of the AAS, 2. Re-look at the form factor, 3. Flexible placement of devices."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/44.png",
+     "width": 100,
+     "w": 524,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "4. ‘Pull the cord, and save yourself!’ - an over simplistic view"
+      },
+      {
+       "kind": "p",
+       "html": "Actual usage of the AAS is more complex than we thought it is. Incidents where they should have pulled the cord but they did not do so. One senior forgot about the presence of the pull-cord, while another mentioned that it was out of reach. There is also a real struggle in terms of deciding on the ‘pulling’ factor."
+      },
+      {
+       "kind": "p",
+       "html": "For urgent but deemed as non life-threatening use case - not all seniors wish to put their private matters for all to know and to see. With PAB, we are transforming the alarm system from a public stage to a private one where it can be ‘personal’."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/45.png",
+       "w": 1358,
+       "h": 557
+      },
+      {
+       "src": "assets/personal-alert-button-system/46.png",
+       "w": 520,
+       "h": 448
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "5. PAB performed better than the AAS"
+      },
+      {
+       "kind": "p",
+       "html": "After using PAB, seniors rated lower scores for AAS. <br>Socially isolated seniors were more likely to rate PAB favourably, but not for AAS."
+      },
+      {
+       "kind": "p",
+       "html": "The favourable results for PAB were due to"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ 24/7 service,"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Novelty factor"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Tailored ‘personal care’ service"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Hardware improvements"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/47.png",
+       "w": 870,
+       "h": 642
+      },
+      {
+       "src": "assets/personal-alert-button-system/48.png",
+       "w": 1354,
+       "h": 683
+      },
+      {
+       "src": "assets/personal-alert-button-system/49.png",
+       "w": 641,
+       "h": 479
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "6. Seniors were careful to avoid cry wolf cases"
+      },
+      {
+       "kind": "p",
+       "html": "There were 109 counts of button presses. Close to 87% of the presses were due to accidental triggers (i.e sensitive buttons) and ghosting cases."
+      },
+      {
+       "kind": "p",
+       "html": "Seniors were careful to avoid cry wolf cases. Shows that users have no intention of abusing the system, even though PAB is a private-facing one."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/50.png",
+     "width": 100,
+     "w": 626,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "7. Used system as their urgent personal care advisors"
+      },
+      {
+       "kind": "p",
+       "html": "This evolves the initial role of the system, which was thought to be handling life-threatening emergency cases. In fact, seniors were cognizant that they should be calling ambulance themselves whenever possible to speed up the rescue time. Seniors expect Teleops to notify NOK should anything happen - the bridge for seniors and their NOK."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/51.png",
+       "w": 608,
+       "h": 725
+      },
+      {
+       "src": "assets/personal-alert-button-system/52.png",
+       "w": 1418,
+       "h": 699
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Testing Button Design with seniors"
+      },
+      {
+       "kind": "p",
+       "html": "Buttons are of LoRaWAN protocol - low-power, wide-area network; allow device to be wireless, lower maintenance, lesser gateway required = affordable and scalable."
+      },
+      {
+       "kind": "h3",
+       "html": "Findings on user acceptability -"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Color matters - it shouldn't be too white"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Splash-proof? Are you sure?"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Easy installation is important"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ It shouldn't look like an eye looking at me!"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/53.jpg",
+       "w": 505,
+       "h": 237
+      },
+      {
+       "src": "assets/personal-alert-button-system/54.jpg",
+       "w": 1280,
+       "h": 799
+      },
+      {
+       "src": "assets/personal-alert-button-system/55.jpg",
+       "w": 1280,
+       "h": 744
+      },
+      {
+       "src": "assets/personal-alert-button-system/56.jpg",
+       "w": 1280,
+       "h": 960
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Wearable Personal Alert Button for seniors?"
+      },
+      {
+       "kind": "p",
+       "html": "17 out of 20 elderly said yes to a wearable button."
+      },
+      {
+       "kind": "p",
+       "html": "However, only 5 of the 17 will wear the button at all times."
+      },
+      {
+       "kind": "p",
+       "html": "Lone seniors who have other reliable modes of assurance (i.e. maid/smartphone) and seniors who don’t travel, do not perceive a need for PAB-wearable."
+      },
+      {
+       "kind": "p",
+       "html": "▪️ “My maid follows me everywhere. I don’t need.“I need the wall button because my maid doesn’t speak english. She might not know what to do if anything were to happen to me”(P8)"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ “I use my handphone” (P15)"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ “Would it be very troublesome? I’m afraid that I will lose it. Watch, no I don’t wear it. Necklace, it will be in the way. I don’t need, I don’t need all these. I don’t go out these days, except to level 2 SAC. My legs hurt.” (P20)"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Design recommendations"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/57.png",
+     "width": 80,
+     "w": 1419,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Strategically evolved a 'button' into an ecosystem -"
+      },
+      {
+       "kind": "h3",
+       "html": "GALE (GovTech Assisted Living Ecosystem)"
+      },
+      {
+       "kind": "p",
+       "html": "Product ➡️ Platform ➡️ Ecosystem ➡️ OS"
+      },
+      {
+       "kind": "p",
+       "html": "1. Upgrade to CAT-M1 button"
+      },
+      {
+       "kind": "p",
+       "html": "2. Wearable button"
+      },
+      {
+       "kind": "p",
+       "html": "3. Explore Unobstructive monitoring of seniors with radar"
+      },
+      {
+       "kind": "p",
+       "html": "4. Partner with other IoT companies for Public-Private Partnership"
+      },
+      {
+       "kind": "p",
+       "html": "5. Now sits on Singapore Standards Councils as working committee to help regulate acceptable response model - using our research findings to push for user centric product that will save lives,quicker response time."
+      },
+      {
+       "kind": "p",
+       "html": "6. Integrate with Community Nurses services"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/personal-alert-button-system/58.png",
+       "w": 1509,
+       "h": 873
+      },
+      {
+       "src": "assets/personal-alert-button-system/59.jpg",
+       "w": 1090,
+       "h": 1088
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Challenges and Learnings"
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Being the lead for both interaction design and research means that design sprint has to wind down when we are doing fieldwork. Team can be easily burn out."
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Requirement of 'affordable' limits technology. We handled that, but sometimes, I wonder if we are introducing self-chilling effect way too early in the game."
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Operation stakeholders buy-in is key to nationwide implementation. UX includes easing their operations with good design."
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Interviewing and surveying seniors is another ball game. It's not as tough as interviewing 5yo preschoolers which I've done before - but the challenge is in keeping the conversation in focus."
+      },
+      {
+       "kind": "p",
+       "html": "▪️ Senior can't comprehend 7-point scale as well as 10-point scale. Avoid mentioning the number '4' in the scale, especially on health-related questions, and use label to describe instead."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Continuous Improvement"
+      },
+      {
+       "kind": "p",
+       "html": "Product is live after a year. But continuous improvement is important."
+      },
+      {
+       "kind": "h3",
+       "html": "Human is always the weakest link"
+      },
+      {
+       "kind": "p",
+       "html": "Of all aspects of the response model that we've designed and tested extensively, it turns out - Senior activity centres operators, knowing that there are teleops operators now, no longer actively pick up cases as fast. Hence, we added stats to nudge them to be accountable."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/personal-alert-button-system/60.png",
+     "width": 100,
+     "w": 920,
+     "caption": null
+    }
+   ]
+  },
+  "oneservice-mobile-app-v4": {
+   "title": "OneService Mobile App V4",
+   "description": "Crowdsource to report municipal issues - Participatory App for Urban Planning",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Project goal"
+      },
+      {
+       "kind": "h3",
+       "html": "Business goal"
+      },
+      {
+       "kind": "p",
+       "html": "Increase stickiness of the app whom original intent is to proactively listens and promptly resolves citizen’s complaints on municipal services"
+      },
+      {
+       "kind": "h3",
+       "html": "Project goal"
+      },
+      {
+       "kind": "p",
+       "html": "Revamp app from V3 to V4 to include report, transact, inform, community features. The immediate V4 will include 1st 3 modules, with features such as purchase of parking coupons."
+      },
+      {
+       "kind": "h3",
+       "html": "Design goal"
+      },
+      {
+       "kind": "p",
+       "html": "Design a mobile app that is delightful and useful, with scalable design in frame"
+      },
+      {
+       "kind": "h3",
+       "html": "Research goal"
+      },
+      {
+       "kind": "p",
+       "html": "1. Understand current users' experience with V3 and their expectations of V4 <br>2. Evaluate design usability<br>3. Identify stakeholders' goals and pain points"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/01.png",
+     "width": 100,
+     "w": 374,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Process"
+      },
+      {
+       "kind": "p",
+       "html": "This is the process for this project. I am involved from end-to-end throughout this process."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/02.png",
+     "width": 80,
+     "w": 1524,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Discovery - interview with stakeholders"
+      },
+      {
+       "kind": "lead",
+       "html": "Understanding their goals, KPIs, pain points, problem statement"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/03.png",
+     "width": 78,
+     "w": 931,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Discovery - Based on Current app"
+      },
+      {
+       "kind": "lead",
+       "html": "Observations of current usage data (from firebase analytics) and doing a stocktake with heuristic evaluation"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/04.png",
+     "width": 80,
+     "w": 1492,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Managing design with user journeys and taskflows"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/05.png",
+     "width": 100,
+     "w": 1156,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "1st iteration hi-fi prototype"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️ Hi-fi mockup"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️Principle software to build quick prototype"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️Guerilla testing with 22 current users"
+      },
+      {
+       "kind": "h3",
+       "html": "Design to fulfill business requirements of having:"
+      },
+      {
+       "kind": "p",
+       "html": "1. Report municipal cases"
+      },
+      {
+       "kind": "p",
+       "html": "2. Transactions with municipal"
+      },
+      {
+       "kind": "p",
+       "html": "3. Engage community"
+      },
+      {
+       "kind": "p",
+       "html": "4. Inform community"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/06.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Test goals"
+      },
+      {
+       "kind": "h3",
+       "html": "Examine the effectiveness of the overall design solution"
+      },
+      {
+       "kind": "p",
+       "html": "1. How useful is the home content for the user groups?"
+      },
+      {
+       "kind": "p",
+       "html": "2. Are the existing users able to grasp the concept of the new app interface, without much explanation?"
+      },
+      {
+       "kind": "h3",
+       "html": "Evaluate the usability of the crucial task flows"
+      },
+      {
+       "kind": "p",
+       "html": "1. How easily do the users get started in submitting cases/parking?"
+      },
+      {
+       "kind": "p",
+       "html": "2. How easily do they get to the right category?"
+      },
+      {
+       "kind": "p",
+       "html": "3. Do they understand the concept of real-time photo for illegal parking?"
+      },
+      {
+       "kind": "h2",
+       "html": "Guerilla testing with 22 people in a session"
+      },
+      {
+       "kind": "p",
+       "html": "Entire scrum team plus product owner team got activated to help out as interviewers"
+      },
+      {
+       "kind": "lead",
+       "html": "▪️22 participants"
+      },
+      {
+       "kind": "p",
+       "html": "▪️18 - 61 years old, mean = 34"
+      },
+      {
+       "kind": "p",
+       "html": "▪️14 Male, 7 Female"
+      },
+      {
+       "kind": "h3",
+       "html": "Train and brief interviewers"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Preparation"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Session script"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Task sheet"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Structured interview protocol &amp; survey"
+      },
+      {
+       "kind": "h3",
+       "html": "Debrief, synthesizing with Rose, Bud, Thorn"
+      },
+      {
+       "kind": "h2",
+       "html": "Guerilla testing instruments"
+      },
+      {
+       "kind": "p",
+       "html": "Prototype (by Principle)"
+      },
+      {
+       "kind": "p",
+       "html": "Task sheet"
+      },
+      {
+       "kind": "p",
+       "html": "USE Questionnaire to measure"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Ease of use"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Usefulness"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Learnability"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Satisfaction"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/oneservice-mobile-app-v4/07.png",
+       "w": 1170,
+       "h": 657
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/08.jpg",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/09.jpg",
+       "w": 1600,
+       "h": 898
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/10.png",
+       "w": 410,
+       "h": 756
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/11.png",
+       "w": 852,
+       "h": 939
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/12.png",
+       "w": 1200,
+       "h": 845
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/13.png",
+       "w": 1286,
+       "h": 597
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Findings &amp; Design Recommendations"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/oneservice-mobile-app-v4/14.jpg",
+       "w": 1920,
+       "h": 858
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/15.jpg",
+       "w": 1920,
+       "h": 730
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/16.jpg",
+       "w": 1920,
+       "h": 739
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/17.jpg",
+       "w": 1920,
+       "h": 807
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/18.jpg",
+       "w": 1920,
+       "h": 1039
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/19.jpg",
+       "w": 1920,
+       "h": 731
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "2nd iteration hi-fi prototype"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Hi-fi mockup"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Principle software to build quick prototype"
+      },
+      {
+       "kind": "p",
+       "html": "▪️Lab usability testing with 5 participants"
+      },
+      {
+       "kind": "p",
+       "html": "Design updated based on recommendations"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/20.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Lab test with eye-tracking tool"
+      },
+      {
+       "kind": "p",
+       "html": "5 participants to perform 8 tasks in each session"
+      },
+      {
+       "kind": "p",
+       "html": "1 pilot session"
+      },
+      {
+       "kind": "p",
+       "html": "1 moderator, 1 observer"
+      },
+      {
+       "kind": "p",
+       "html": "Product owner to observe from next room"
+      },
+      {
+       "kind": "h2",
+       "html": "Findings in UI issues"
+      },
+      {
+       "kind": "p",
+       "html": "Aesthetic issues, vertical ellipsis icon not obvious"
+      },
+      {
+       "kind": "p",
+       "html": "Missed out on 'Rate our Service'"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/oneservice-mobile-app-v4/21.png",
+       "w": 607,
+       "h": 894
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/22.png",
+       "w": 1402,
+       "h": 1042
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/23.png",
+       "w": 823,
+       "h": 955
+      },
+      {
+       "src": "assets/oneservice-mobile-app-v4/24.png",
+       "w": 408,
+       "h": 714
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "UI DESIGN"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/25.jpg",
+     "width": 100,
+     "w": 1167,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/26.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Animating different splash screens"
+      },
+      {
+       "kind": "lead",
+       "html": "And tested preference among scrum team and designers"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/27.gif",
+     "width": 100,
+     "w": 375,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/28.gif",
+     "width": 100,
+     "w": 375,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/oneservice-mobile-app-v4/29.gif",
+     "width": 100,
+     "w": 375,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Thoughts ABOUT this project"
+      },
+      {
+       "kind": "p",
+       "html": "That was 2018 - where Chinese mobile applications caught the world's attention of having all functionalities in a single app."
+      },
+      {
+       "kind": "p",
+       "html": "In a way, this project was trying to emulate that. Among the team, there are diverse opinions of whether the chinese style (buffet app) or the western style (ala carte app) works better. Which one brings better user experience? That was the question in 2018."
+      }
+     ]
+    }
+   ]
+  },
+  "flowbanker-fx-portal": {
+   "title": "Flowbanker - FX Portal",
+   "description": "A FX hedging portal for MNC clients",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Value proposition and features"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/01.png",
+     "width": 100,
+     "w": 843,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/02.png",
+     "width": 100,
+     "w": 843,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/03.png",
+     "width": 100,
+     "w": 843,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Managing design with user journey"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/04.jpg",
+     "width": 100,
+     "w": 695,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Dashboard UI to facilitate ease of managing FX hedges"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/05.jpg",
+     "width": 100,
+     "w": 954,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/06.jpg",
+     "width": 100,
+     "w": 1266,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/07.jpg",
+     "width": 100,
+     "w": 954,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/flowbanker-fx-portal/08.jpg",
+     "width": 100,
+     "w": 954,
+     "caption": null
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/flowbanker-fx-portal/09.jpg",
+       "w": 1266,
+       "h": 694
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/10.jpg",
+       "w": 1271,
+       "h": 1223
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/11.jpg",
+       "w": 1272,
+       "h": 1082
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/12.jpg",
+       "w": 1270,
+       "h": 945
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/13.jpg",
+       "w": 1275,
+       "h": 1165
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/14.jpg",
+       "w": 1278,
+       "h": 989
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/15.jpg",
+       "w": 1276,
+       "h": 1073
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/16.jpg",
+       "w": 1275,
+       "h": 874
+      },
+      {
+       "src": "assets/flowbanker-fx-portal/17.jpg",
+       "w": 954,
+       "h": 1254
+      }
+     ],
+     "caption": null
+    }
+   ]
+  },
+  "digital-token-login-biometric-2fa": {
+   "title": "Digital Token Login",
+   "description": "Designing the first-time setup for soft-token login with biometrics 2FA",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "This project scope seems simple – designing the first-time setup for soft-token login. The challenge, however, is to design for an authentication process that is compulsory and painless. In short – user cannot skip it and we should not lengthen this necessary process. It is about compromising in setup time without creating a dent in the user experience. All setups scenarios would have faced this challenge. This is even more so for digital token setups, which requires the cooperation of environmental factors."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/01.png",
+     "width": 100,
+     "w": 1884,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "Let’s start off with a simple persona for soft token login use case (aka. digital token). In consideration of practical timeline, secondary literature was consulted (instead of gathering primary data) for designing for biometric login to generate design requirements. The resulting UI screens are below. Logo was removed and censored for presentation purpose."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/02.png",
+     "width": 100,
+     "w": 1830,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/03.png",
+     "width": 100,
+     "w": 1866,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/04.png",
+     "width": 100,
+     "w": 1776,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/05.png",
+     "width": 100,
+     "w": 1890,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "UI DESIGN"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/06.jpg",
+     "width": 100,
+     "w": 1400,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/07.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/digital-token-login-biometric-2fa/08.jpg",
+     "width": 100,
+     "w": 1600,
+     "caption": null
+    }
+   ]
+  },
+  "quizzoo": {
+   "title": "Quizzoo",
+   "description": "Quizzoo is an online platform that crowdsource participants and facilitates payments for researchers.",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "This B2C platform’s project scope involves logo design and branding, personas creation, requirement gathering, wireframing, hi-fi mockups, and usability testing."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/01.jpg",
+     "width": 100,
+     "w": 800,
+     "caption": null
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/quizzoo/02.jpg",
+       "w": 1000,
+       "h": 667
+      },
+      {
+       "src": "assets/quizzoo/03.jpg",
+       "w": 801,
+       "h": 801
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/quizzoo/04.jpg",
+       "w": 1000,
+       "h": 2277
+      },
+      {
+       "src": "assets/quizzoo/05.jpg",
+       "w": 1000,
+       "h": 2123
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Requirements Gathering"
+      },
+      {
+       "kind": "p",
+       "html": "Two personas were conceptualized after interviewing five target users (i.e. researchers). Other than the basic requirement of sourcing for participants, it was found that the platform requires the design requirements of"
+      },
+      {
+       "kind": "p",
+       "html": "1. Filtering for target samples – reaching out to the right group of sample size in the shortest time,"
+      },
+      {
+       "kind": "p",
+       "html": "2. Facilitating micro-payment without collecting unnecessary sensitive details"
+      },
+      {
+       "kind": "p",
+       "html": "3. Convenient rescheduling through mass email and automatic start/stop recruitment to meet target quota."
+      },
+      {
+       "kind": "h3",
+       "html": "PERSONAS"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/quizzoo/06.jpg",
+       "w": 1200,
+       "h": 784
+      },
+      {
+       "src": "assets/quizzoo/07.jpg",
+       "w": 1200,
+       "h": 784
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "User Journeys to Hi-fi Prototype"
+      },
+      {
+       "kind": "p",
+       "html": "User journeys were created in the initial stage, and of which four pivotal tasks were prioritized to create wireframes for both mobile application and browser website.  Mid-fi prototype was created and tested for the ease of ‘creating a study’ – i.e. the ease of filling up the form. The emphasis is on making sure entries are saved at each step and minimize drop-out through effective form design. With these findings, a Hi-fi prototype was visualized and built with Adobe Muse and Semantic UI Framework."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/08.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/09.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/10.jpg",
+     "width": 100,
+     "w": 1500,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/11.jpg",
+     "width": 100,
+     "w": 1500,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/12.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/13.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/quizzoo/14.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    }
+   ]
+  },
+  "smart-tracker-for-people-with-dementia-pwd": {
+   "title": "Smart tracker for people with Dementia (PwD)",
+   "description": "Wander!lost is a smart tracker prototype designed from the care-centered approach., to mitigate the risk of wandering (and getting lost) among people with Dementia (PwD) through the use of A.I",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "What are we trying to solve?"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/01.png",
+     "width": 80,
+     "w": 1811,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "How might we track people with dementia (PwD) to prevent lost cases? 🤷"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "/Track them like an object? Absolutely not."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Person-centered Dementia Care (VIPS)"
+      },
+      {
+       "kind": "lead",
+       "html": "To humanize PwD and see them not as degraded bodies"
+      },
+      {
+       "kind": "p",
+       "html": "1) We VALUE PwD"
+      },
+      {
+       "kind": "p",
+       "html": "2) Tailor to INDIVIDUAL needs"
+      },
+      {
+       "kind": "p",
+       "html": "3) See their PERSPECTIVE"
+      },
+      {
+       "kind": "p",
+       "html": "4) Positive SOCIAL environment"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/02.png",
+     "width": 100,
+     "w": 700,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "How might we empower people with dementia (PwD) to wander? 👌"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/03.jpg",
+     "width": 80,
+     "w": 1155,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/04.jpg",
+     "width": 80,
+     "w": 1754,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "User Interfaces Mockups on Wander!lost"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/05.jpg",
+     "width": 100,
+     "w": 620,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/06.jpg",
+     "width": 80,
+     "w": 1024,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/smart-tracker-for-people-with-dementia-pwd/07.jpg",
+     "width": 80,
+     "w": 1024,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Read the conference paper here"
+      }
+     ]
+    },
+    {
+     "type": "embed",
+     "src": "https://drive.google.com/file/d/1pvhsEkSyrz5BbtrevEg11bL6p1pZUx3v/preview",
+     "ratio": 94.23,
+     "maxw": 1040,
+     "width": 100,
+     "caption": null
+    }
+   ]
+  },
+  "the-experience-of-collecting-music-in-the-streaming-age": {
+   "title": "Collecting Music in the Streaming Age",
+   "description": "An experiment on the experience of digital collection and possession",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Why Download When You Can Stream? The Experience of Collecting Music in the Streaming Age"
+      },
+      {
+       "kind": "p",
+       "html": "The experience of digital collection and possession is one topic that many people can relate to. In this study, we answer the question of what is the impact of streaming on music collection? Do individuals still desire to own and possess media content? We carried out a multi-stage study with a randomized field- experiment that introduced an on-demand music streaming service to 26 music collectors and later, a survey study with 201 music collectors."
+      },
+      {
+       "kind": "p",
+       "html": "We found that despite access to streaming music content, our participants were still inclined to own media files. Our findings highlight that streaming is a poor substitute for the gratifications found in collecting music files. Despite this, streaming services are viewed as an indispensable way to sample music and facilitate the aggregation of one’s media collection. We discuss efforts to improve on the collection experience and encourage a holistic transition of downloading to streaming model."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/the-experience-of-collecting-music-in-the-streaming-age/01.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "embed",
+     "src": "https://drive.google.com/file/d/1UtitBr6xe7_3Pl-DpQPQ35WXSk255kNN/preview",
+     "ratio": 94.23,
+     "maxw": 1040,
+     "width": 100,
+     "caption": null
+    }
+   ]
+  },
+  "crowd-trails-experience-of-places": {
+   "title": "CrowdTrails – Experience of places",
+   "description": "Crowd Trails is a location-aware mobile application for creating and sharing geographic trails.",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "Like a digital tourist guide, it features a database of trails for users to choose from. Users can contribute by sharing their own experiences of the trail, uploading new media, and liking or writing comments about other people’s stories."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/crowd-trails-experience-of-places/01.jpg",
+     "width": 100,
+     "w": 1024,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/crowd-trails-experience-of-places/02.jpg",
+     "width": 100,
+     "w": 1024,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "About the study"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/crowd-trails-experience-of-places/03.jpg",
+       "w": 1024,
+       "h": 768
+      },
+      {
+       "src": "assets/crowd-trails-experience-of-places/04.jpg",
+       "w": 671,
+       "h": 908
+      },
+      {
+       "src": "assets/crowd-trails-experience-of-places/05.jpg",
+       "w": 1200,
+       "h": 750
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/crowd-trails-experience-of-places/06.jpg",
+     "width": 100,
+     "w": 1130,
+     "caption": null
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/crowd-trails-experience-of-places/07.jpg",
+       "w": 1022,
+       "h": 679
+      },
+      {
+       "src": "assets/crowd-trails-experience-of-places/08.jpg",
+       "w": 1022,
+       "h": 679
+      },
+      {
+       "src": "assets/crowd-trails-experience-of-places/09.jpg",
+       "w": 1022,
+       "h": 679
+      },
+      {
+       "src": "assets/crowd-trails-experience-of-places/10.jpg",
+       "w": 1022,
+       "h": 796
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Design Iteration based on findings"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/crowd-trails-experience-of-places/11.png",
+       "w": 751,
+       "h": 846
+      },
+      {
+       "src": "assets/crowd-trails-experience-of-places/12.jpg",
+       "w": 1000,
+       "h": 565
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "For more in-depth reading"
+      }
+     ]
+    },
+    {
+     "type": "embed",
+     "src": "https://drive.google.com/file/d/0B46UrlrIwX90UFQtSDZKdzlPbDQ/preview",
+     "ratio": 94.23,
+     "maxw": 1040,
+     "width": 100,
+     "caption": null
+    }
+   ]
+  },
+  "sonicbard-real-time-sound-control-for-storytellers": {
+   "title": "sonicBard - Tell Story with Sound",
+   "description": "Enhancing the experience of traditional storytelling with real time sound control in performances",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "sonicBard – enhancing the experience of traditional storytelling"
+      },
+      {
+       "kind": "p",
+       "html": "sonicBard is a system designed to provide traditional oral storytellers with real-time sound control in their performances. The concept is similar to providing an instrument such as guitar or Pipa in supporting the telling of a story. The main components for usability evaluation consist of A) a browser-based authoring tool and, B) a music controller  in the form of handheld device."
+      },
+      {
+       "kind": "p",
+       "html": "In an interview with the system designer, we have identified the main aim of sonicBard as enhancing experiences for both storytellers and their audience through propelling audience’s imagination. This is performed through providing storytellers access to a palette of sounds for 1) voice transformation, 2) non-diegetic sounds, 3) sound effects. In addition to the new creative possibilities, the value of the system lies in the user’s intimate control over timing that effectively bypasses the need for sound technicians. With the precise control over timing, creative use of sound to create spaces in storytelling becomes possible."
+      },
+      {
+       "kind": "p",
+       "html": "This study focuses on the usability evaluation of the music controller. Music controller in the form of handheld device allows it to be tested as props in our study. Field study method was used for the inaugural study of sonicBard hi-fi prototype to establish formative evaluation. This involves observations, interviewing, and surveying of users to collect data on integration with user’s task flows, user needs, and product requirements."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Process"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/sonicbard-real-time-sound-control-for-storytellers/01.jpg",
+     "width": 100,
+     "w": 1176,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/sonicbard-real-time-sound-control-for-storytellers/02.jpg",
+     "width": 100,
+     "w": 1500,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Test objectives"
+      },
+      {
+       "kind": "p",
+       "html": "The product owner of sonicBard interactive system requires usability feedback on a concept prototype for … with real users in a performance."
+      },
+      {
+       "kind": "p",
+       "html": "1. Identifying possibilities and constraints in the bigger picture of testing the value of the system in a creative context"
+      },
+      {
+       "kind": "p",
+       "html": "2. Informing the interface design of digital music controller"
+      },
+      {
+       "kind": "p",
+       "html": "3. Benchmarking, through creating repeatable usability study protocol"
+      },
+      {
+       "kind": "p",
+       "html": "Storytelling is practiced by wide group of communities, from the professional storytellers who make a living from entertaining at events, to motivational speakers and toastmasters who are essentially telling life stories, to parents who read bedtime stories in the comfort of one young audience. For convenience and practicality, the sampling frame for this study is set as trained storyteller with audience – Childcare teachers and 5yo children. Data on users and audiences were collected on site at childcare centres."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/sonicbard-real-time-sound-control-for-storytellers/03.jpg",
+     "width": 100,
+     "w": 1103,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/sonicbard-real-time-sound-control-for-storytellers/04.jpg",
+     "width": 100,
+     "w": 1108,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Literature Review on Human Computer Interaction &amp; Children"
+      },
+      {
+       "kind": "p",
+       "html": "For children aged 2 to 7, their attention span is brief. They can only hold one thing in memory at a time (Bruckman &amp; Bandlow, 2002). With that, we have designed the testing to be completed in one sitting within a day. This is to aid the children to compare the experience of storytelling with and without sonicBard."
+      },
+      {
+       "kind": "p",
+       "html": "In set-up and planning guidelines mentioned by Khannum and Trivedi (2012), we should avoid using the same sequence of the tasks for it will be boring for the children. With that, we planned to have the storytellers telling different stories, but to avoid confounding findings; we will choose two stories from the same book series. (note: applicable to children being tested)"
+      },
+      {
+       "kind": "p",
+       "html": "The camera should be arranged such that children are not directly facing the video camera. The maximum test session should be 1 hour. Parent’s consent has to be obtained before the test sessions (Bruckman &amp; Bandlow, 2002)."
+      },
+      {
+       "kind": "p",
+       "html": "Children in pre-school age (ages 2-5) are too young to clearly express their satisfaction levels (Khanum &amp; Trivedi, 2012). Khannum and Trivedi (2012) recommended that relying on one type of usability evaluation method is unwise for the children’s logical thinking and reasoning capabilities are not fully developed. Therefore, besides interviewing the children which is a form of direct verbal elicitation usually used with adults, we will carried out survey which will allows flexible approaches in expressing emotion, thoughts, and opinions through activities."
+      },
+      {
+       "kind": "p",
+       "html": "Alsumait, Al-osaimi, and Alfedaghi (2008) investigated the effectiveness of five survey techniques for the evaluation of the usability of e-learning programs for five- and six-year-old children. In line with Khannum and Trivedi (2012) findings, they concluded that when a survey is carried out with young children, it is advisable to use as many different techniques as possible in order to increase the validity of the findings."
+      },
+      {
+       "kind": "p",
+       "html": "One such identified evaluation method is the use of “Smileyometer” scales (Alsumait et al., 2008). The scales measures the child’s feelings about the activity, from “brilliant” to “being let-down”."
+      },
+      {
+       "kind": "p",
+       "html": "Thus, upon wrapping up with the storytelling sessions, the children will be given Smileyometer scales on a piece of paper. They will be asked to rate for both stories. Since younger children may be uncomfortable going through the interview alone, the children will be asked for their opinion in a focus group. We will also ask them questions during break time. This provides a chance for the interviewer to ask questions while the children are immerse in a comfortable setting."
+      },
+      {
+       "kind": "p",
+       "html": "Cammisa, Montrone, and Caroli (2011) developed a new methodology to perform focus group with preschool children. Children were seated in a big group of maximum 12 participants to create comfortable and friendly environment. Taken into consideration of children shying away in a new and unknown environment, the focus group is conducted in the classroom with the presence of a familiar class teacher. They are asked to draw themselves in their preferred way of playing and later moved into a more private part of the classroom to ask them individually on a few questions about their drawings."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Methodology"
+      },
+      {
+       "kind": "p",
+       "html": "A repeated-measures design with 12 subjects and two treatments will be used. Participants will be exposed to two different manipulations where sonicBard will be present for one treatment, and absent for another treatment, in their storytelling performance.Childcare teachers are the targeted participants, for they are trained in storytelling and do that on a daily basis in their interaction with children."
+      },
+      {
+       "kind": "p",
+       "html": "Twelve subjects aged 21-50 will be divided equally into three age groups; 21-30, 31-40, 41-50. Technology savviness and age is a control variable in this experiment. All subjects should be able to use smartphone with ease and is comfortable with computers to avoid confounding findings in analyzing ease-of-use of sonicBard."
+      },
+      {
+       "kind": "p",
+       "html": "The test sessions will be conducted in the field. Direct observation method will be used as user’s interactions are recorded. For the task on setting-up the music controller, the test users are asked to speak loudly about what they think is happening, what they are trying to do and why they perform an operation. There will be post-task interviews to probe on experiences."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/05.jpg",
+       "w": 720,
+       "h": 1176
+      },
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/06.jpg",
+       "w": 1400,
+       "h": 788
+      },
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/07.png",
+       "w": 591,
+       "h": 591
+      },
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/08.png",
+       "w": 697,
+       "h": 122
+      },
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/09.png",
+       "w": 1016,
+       "h": 356
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Analysis and Design Recommendations"
+      },
+      {
+       "kind": "p",
+       "html": "We have four main sets of data source: user interviews, surveys, field-notes, and recorded videos. These data were cleaned up and coded respectively."
+      },
+      {
+       "kind": "p",
+       "html": "A few points on design recommendations were reported and ranked in terms of severity;"
+      },
+      {
+       "kind": "p",
+       "html": "1. One of the main issues that stood out was on the fact that there was no stop button for the sounds, “It didn’t stop raining”. User expressed that she is likely to discontinue usage of controller in her storytelling performance in cases of perceived system malfunction. Also, when user forgot to press scene 5 to activate raining sound, she lost the sense of perceived control in her performance. To minimize the impacts of such errors, the interface should be broken up into ‘scenes’, such that when one scene fails, the next scene can be loaded without issues and user can continue on with usage. This is especially important given the linearity of storytelling."
+      },
+      {
+       "kind": "p",
+       "html": "2. User’s auto-lock function that turn off the phone screen was another issue that pops up during the testing. There should be a reminder or button for user to turn-off their auto-lock in their phone setting before using the controller."
+      },
+      {
+       "kind": "p",
+       "html": "3. The sounds should ideally come directly from the storyteller’s ‘stage’. A ‘cosmetic’ point that we missed out in the planning: The speakers were placed at one side of the stage. It became a distraction at the start when audience’s head were tilt to another direction away from the storyteller. The sounds are better off coming from the storyteller’s direction to portray a stage – to immerse audience in the story."
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/10.png",
+       "w": 678,
+       "h": 1110
+      },
+      {
+       "src": "assets/sonicbard-real-time-sound-control-for-storytellers/11.png",
+       "w": 678,
+       "h": 1110
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Other findings"
+      },
+      {
+       "kind": "h3",
+       "html": "How intuitive is the performance gesture involved?"
+      },
+      {
+       "kind": "p",
+       "html": "1. Incorporating Swapping/Sliding interface design requires more precise touch and therefore, requires more cognitive bandwidth from users."
+      },
+      {
+       "kind": "p",
+       "html": "2. Bigger buttons and bigger font size is needed to make scene switching more intuitive"
+      },
+      {
+       "kind": "h3",
+       "html": "Does the sound system enhance audience’s experience of the performance?"
+      },
+      {
+       "kind": "p",
+       "html": "1. Audiences enjoyed the sounds [based on data collected through This/That method]. Some audiences were able to recall the sound sequence."
+      }
+     ]
+    }
+   ]
+  },
+  "scribz-gesture-based-interaction": {
+   "title": "Scribz – Gesture Based Interaction",
+   "description": "Scribz, an annotation tool, is a gesture interaction product that can used in a office context for creative professionals.",
+   "blocks": [
+    {
+     "type": "image",
+     "src": "assets/scribz-gesture-based-interaction/01.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Business Goal"
+      },
+      {
+       "kind": "p",
+       "html": "Scribz is a concept product that started off with a challenge of incorporating gestural interaction into the saturated Desktop PC market. It is a real challenge in the sense that, the solution must be conceptualized from bottom-up and it is probably a product that nobody knows that they need it until they see one (e.g. Apple’s iPad)."
+      },
+      {
+       "kind": "h2",
+       "html": "UX Process"
+      },
+      {
+       "kind": "p",
+       "html": "The project started off with user research to gather design requirements. Other than interviews, design probes and contextual inquiry methods were used to extract data that are useful to tackle this challenge. We then proceed to understand about this novel field of human-computer-interaction by learning the contemporary accepted gestural-interaction patterns."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/scribz-gesture-based-interaction/02.jpg",
+     "width": 80,
+     "w": 1148,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Gathering Requirements"
+      },
+      {
+       "kind": "p",
+       "html": "Learning the People, Activities, Context, and Technology of various creative roles."
+      },
+      {
+       "kind": "p",
+       "html": "Creative professionals primarily immerse in desktop working environment with intense creative works produced on desktop. The desktop would requires high processing power. Creative professionals are also hardwired to the keyboard shortcuts and mouse usage. Therefore, it will be difficult to introduce a new interaction framework in their workflow, especially if the aim is to use gestural-interaction to replace currently accepted way of usage."
+      },
+      {
+       "kind": "h3",
+       "html": "In light of that, we consider these point:"
+      },
+      {
+       "kind": "p",
+       "html": "1. Users are hesitant to having additional devices to interact with on their desktops"
+      },
+      {
+       "kind": "p",
+       "html": "2. Adding functions to existing hardware accessories are welcomed, but not adding devices"
+      },
+      {
+       "kind": "p",
+       "html": "3. Space constraint is real as put it across by the user, “My desk is very big but I always think that it is small because there are already many devices and things around my desktop. I don’t know whether adding another one would make things worse.”"
+      },
+      {
+       "kind": "p",
+       "html": "4. User are receptive to adapting new technology if it simplify the current process to improve efficiency."
+      },
+      {
+       "kind": "p",
+       "html": "5. Opportunity in streamlining the manipulate functions such as rotating or transforming virtual objects"
+      },
+      {
+       "kind": "p",
+       "html": "6. Gestures should require only minimal movements"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/scribz-gesture-based-interaction/03.png",
+     "width": 79,
+     "w": 1852,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Two quotes on the feedback process in the creative workflow"
+      },
+      {
+       "kind": "p",
+       "html": "“Sometimes when feedback comes back to me, I don’t always understand what the other person is trying to say. When it [feedback] comes back as a wall-of-text, I switch off.”"
+      },
+      {
+       "kind": "p",
+       "html": "“…must send screenshot to get feedback. While waiting for reply to email, what do I do?”"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h3",
+       "html": "Categorizing desktop tasks for creative professionals"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/scribz-gesture-based-interaction/04.jpg",
+       "w": 700,
+       "h": 400
+      },
+      {
+       "src": "assets/scribz-gesture-based-interaction/05.jpg",
+       "w": 700,
+       "h": 400
+      },
+      {
+       "src": "assets/scribz-gesture-based-interaction/06.jpg",
+       "w": 700,
+       "h": 400
+      },
+      {
+       "src": "assets/scribz-gesture-based-interaction/07.jpg",
+       "w": 700,
+       "h": 400
+      },
+      {
+       "src": "assets/scribz-gesture-based-interaction/08.jpg",
+       "w": 700,
+       "h": 400
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Design solution"
+      },
+      {
+       "kind": "p",
+       "html": "After analysis, we came up with a tool for collaborative workspace. Our inspiration came from open-concept workspace for regular collaboration and feedback-sharing session. In a usual collaboration context in-front of a desktop, there will be at least one spectator, and only one user who interacts with the computer. Scribz is a product that wants to create the experience of interactive collaboration."
+      },
+      {
+       "kind": "p",
+       "html": "Gesture makes sense for this usage because there is no need for additional devices, and the sense of ownership is preserved."
+      },
+      {
+       "kind": "p",
+       "html": "Since working context greatly benefits from informal feedback, designers can work better as they bounce ideas off each other. Considering user’s relationship with the office desktop, two main features were proposed for the goal of interactive collaboration. Our product should provide ‘drive-by collaboration‘ and ‘throw-up report’."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/scribz-gesture-based-interaction/09.jpg",
+     "width": 100,
+     "w": 842,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/scribz-gesture-based-interaction/10.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/scribz-gesture-based-interaction/11.jpg",
+     "width": 100,
+     "w": 842,
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "interaction gestures for isomorphic and non-isomorphic manipulation"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/scribz-gesture-based-interaction/12.jpg",
+       "w": 1000,
+       "h": 1163
+      },
+      {
+       "src": "assets/scribz-gesture-based-interaction/13.jpg",
+       "w": 1000,
+       "h": 1163
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "h2",
+       "html": "Prototyping - Wizard of oz"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/scribz-gesture-based-interaction/14.png",
+       "w": 1580,
+       "h": 918
+      },
+      {
+       "src": "assets/scribz-gesture-based-interaction/15.png",
+       "w": 1850,
+       "h": 1156
+      }
+     ],
+     "caption": null
+    },
+    {
+     "type": "embed",
+     "src": "https://player.vimeo.com/video/177672111",
+     "ratio": 56.25,
+     "maxw": 960,
+     "width": 100,
+     "caption": null
+    }
+   ]
+  },
+  "scb-research-portal": {
+   "title": "SCB Research Portal",
+   "description": "",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "This is a revamp styling project for the Global Research Portal. The old portal is in need of a new look. The new style follows the new design style guide - although said style guide wasn't entirely comprehensive."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/scb-research-portal/01.jpg",
+     "width": 100,
+     "w": 692,
+     "caption": null
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "src": "assets/scb-research-portal/02.jpg",
+       "w": 1436,
+       "h": 769
+      },
+      {
+       "src": "assets/scb-research-portal/03.jpg",
+       "w": 1437,
+       "h": 767
+      },
+      {
+       "src": "assets/scb-research-portal/04.jpg",
+       "w": 1431,
+       "h": 850
+      },
+      {
+       "src": "assets/scb-research-portal/05.jpg",
+       "w": 1433,
+       "h": 895
+      },
+      {
+       "src": "assets/scb-research-portal/06.jpg",
+       "w": 718,
+       "h": 1077
+      },
+      {
+       "src": "assets/scb-research-portal/07.jpg",
+       "w": 686,
+       "h": 930
+      },
+      {
+       "src": "assets/scb-research-portal/08.jpg",
+       "w": 712,
+       "h": 649
+      },
+      {
+       "src": "assets/scb-research-portal/09.jpg",
+       "w": 691,
+       "h": 1118
+      },
+      {
+       "src": "assets/scb-research-portal/10.jpg",
+       "w": 699,
+       "h": 1097
+      },
+      {
+       "src": "assets/scb-research-portal/11.jpg",
+       "w": 694,
+       "h": 1164
+      }
+     ],
+     "caption": null
+    }
+   ]
+  },
+  "online-sales-dashboard": {
+   "title": "Online Sales Dashboard",
+   "description": "",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "lead",
+       "html": "This dashboard is designed for internal user’s usage for a company."
+      },
+      {
+       "kind": "p",
+       "html": "It is meant for user to easily zoom down on a particular aspect of a sales revenue from a locale. The information architecture of the dashboard design places the top hierarchy of the information search as the locale first, follows by a breakdown of the various transactions channels of sales revenue."
+      },
+      {
+       "kind": "p",
+       "html": "The locale and transaction channels filters would then display revenue information with relates to 1) products sales , 2) client-specific sales. The ‘Miscellaneous Information Card’ for the amount of rebates given to clients has a separate filtering system on its own – since it cannot be tagged to the top filter of ‘locale’."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/online-sales-dashboard/01.jpg",
+     "width": 100,
+     "w": 1600,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/online-sales-dashboard/02.jpg",
+     "width": 100,
+     "w": 1600,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/online-sales-dashboard/03.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/online-sales-dashboard/04.png",
+     "width": 100,
+     "w": 1280,
+     "caption": null
+    }
+   ]
+  },
+  "megaline-logo": {
+   "title": "Megaline Travel Logo",
+   "description": "",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "Megaline Travel is a travel agency that has rebranded themselves as a new generation of agency."
+      },
+      {
+       "kind": "p",
+       "html": "I designed their new logo to symbolize youthful and exploratory spirit of travelling. I also designed and built their website UI that is powered by Magento"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/megaline-logo/01.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/megaline-logo/02.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/megaline-logo/03.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/megaline-logo/04.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    }
+   ]
+  },
+  "vision-advisory-logo": {
+   "title": "Vision Advisory Logo",
+   "description": "",
+   "blocks": [
+    {
+     "type": "text",
+     "content": [
+      {
+       "kind": "p",
+       "html": "Vision Advisory, a financial services advisory group, was looking to revamp their logo."
+      },
+      {
+       "kind": "p",
+       "html": "I designed their new logo to symbolize wealth and prosperity in an infinite triangle, which is made up of ‘V’ and ‘A’. Using the shape of the new logo, a new corporate branding folder was conceptualized."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "assets/vision-advisory-logo/01.jpg",
+     "width": 100,
+     "w": 1200,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/vision-advisory-logo/02.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/vision-advisory-logo/03.jpg",
+     "width": 100,
+     "w": 1000,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/vision-advisory-logo/04.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/vision-advisory-logo/05.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    },
+    {
+     "type": "image",
+     "src": "assets/vision-advisory-logo/06.jpg",
+     "width": 100,
+     "w": 1920,
+     "caption": null
+    }
+   ]
+  },
+  "contact": {
+   "title": "Contact me via a form",
+   "description": "",
+   "blocks": [
+    {
+     "type": "form"
+    }
+   ]
+  }
+ },
+ "logo": "assets/brand/logo.jpg",
+ "favicon": "assets/brand/favicon.png",
+ "meta_description": "",
+ "site_title": "JOY NG ٩(˘◡˘)۶"
+}
